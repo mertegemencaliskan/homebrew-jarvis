@@ -1,8 +1,8 @@
 class JarvisSwitch < Formula
   desc "Menu-bar status, model details and offload switch for a local OpenClaw assistant"
   homepage "https://github.com/mertegemencaliskan/jarvis-switch"
-  url "https://github.com/mertegemencaliskan/jarvis-switch/archive/refs/tags/v0.7.3.tar.gz"
-  sha256 "3a4e3f37d18fa00690797e090d6575564633b1c8b4ae2b5c3d1e4a8d3c5c0254"
+  url "https://github.com/mertegemencaliskan/jarvis-switch/archive/refs/tags/v0.7.4.tar.gz"
+  sha256 "5c80c57b104c3e70f15863871ae97136b654276fb9efc41c0cf255ee7b62cabb"
   license "MIT"
   head "https://github.com/mertegemencaliskan/jarvis-switch.git", branch: "main"
 
