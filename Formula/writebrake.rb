@@ -1,8 +1,8 @@
 class Writebrake < Formula
   desc "Shows and pauses programs that wear out your Mac's SSD"
   homepage "https://github.com/mertegemencaliskan/writebrake"
-  url "https://github.com/mertegemencaliskan/writebrake/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "06de8d439c0ab354b7d8b9081c7d3251f2339f1e35bcdc36cb16bb68e1577533"
+  url "https://github.com/mertegemencaliskan/writebrake/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "bdee6824c075816e4effe50c59240965bd11d8b4a30a582f83229838b3202177"
   license "MIT"
   head "https://github.com/mertegemencaliskan/writebrake.git", branch: "main"
 
